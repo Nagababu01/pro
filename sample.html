@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Password Strength Checker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fff;
+      color: #000;
+      font-family: Arial, sans-serif;
+    }
+    .top-bar {
+      background: #1f51ff;
+      color: white;
+      padding: 8px 16px;
+      text-align: right;
+      font-size: 14px;
+    }
+    .banner {
+      background-color: #00bfff;
+      padding: 2rem 0;
+      color: black;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+    }
+    .result-text {
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+    .char-type span {
+      margin: 0 0.5rem;
+      color: #555;
+    }
+    .disclaimer {
+      color: #888;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+    .ad-section, .info-section {
+      background-color: #0066ff;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    .info-section p {
+      font-size: 1.25rem;
+      font-weight: 400;
+    }
+    .info-section p strong {
+      font-weight: 600;
+    }
+    .info-section .btn {
+      margin-top: 1rem;
+      border: 1px solid #ffcc00;
+      color: #ffcc00;
+    }
+    .bad-practices {
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+    .bad-practices h2 {
+      color: #007bff;
+      margin-bottom: 3rem;
+    }
+    .bad-practices .icon-box {
+      padding: 1rem;
+    }
+    .bad-practices img {
+      height: 64px;
+      margin-bottom: 1rem;
+    }
+    .bad-practices p {
+      font-weight: 500;
+    }
+    .about-section {
+      background: linear-gradient(to right, #0066ff, #00bfff);
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+    .about-section h2 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .about-section p {
+      max-width: 700px;
+      margin: 1.5rem auto 0;
+      font-size: 1.1rem;
+    }
+    .about-section ul {
+      list-style-type: disc;
+      text-align: left;
+      max-width: 700px;
+      margin: 1rem auto;
+    }
+    .tips-section {
+      background: linear-gradient(to right, #b3e5fc, #e1f5fe);
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+    .tips-section h2 {
+      color: #007bff;
+      font-size: 2.25rem;
+      font-weight: bold;
+    }
+    .tips-section h4 {
+      margin-top: 2rem;
+      color: #444;
+    }
+    .tips-section ul {
+      max-width: 800px;
+      margin: 1rem auto;
+      text-align: left;
+      font-size: 1.1rem;
+    }
+    .tips-section h5 {
+      margin-top: 2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Existing HTML content here -->
+
+  <div class="tips-section">
+    <h2>Strong Passwords Tips and Tricks</h2>
+    <h4>Common mistakes and misconceptions</h4>
+    <ul>
+      <li>Replacing letters with digits and symbols. This technique is well known to hackers so swapping an “E” for a “3” or a “5” for a “S” doesn’t make you much more secure</li>
+      <li>That meeting the minimum requirements for a password makes it strong. By today’s standards, an 8-character password won’t make you very secure</li>
+      <li>That it’s fine to use the same password a lot as long as it’s strong – what if the website is hacked? Do you know how the website stores your password? What if they store it in plaintext?</li>
+    </ul>
+    <h5>Guilty</h5>
+    <ul>
+      <li>Weak practices – storing passwords in the notes field on your phone, does it auto sync to the cloud, iCloud or Dropbox</li>
+      <li>Putting them in a spreadsheet, even password protecting a spreadsheet doesn’t keep the information safe. Check out our <a href="#">blog</a> on this and other security subjects.</li>
+    </ul>
+    <h4 class="mt-5">What makes a strong password?</h4>
+    <p style="max-width: 700px; margin: 0 auto;">
+      A strong password is one that’s either not easily guessed or not easily brute forced. To make it not easily guessed it can’t be a simple word, to make it not easily cracked it needs to be long and complex. Super computers can go through billions of attempts per second to guess a password. Try to make your passwords a minimum of 14 characters.
+    </p>
+  </div>
+
+  <!-- JavaScript stays unchanged -->
+</body>
+</html>

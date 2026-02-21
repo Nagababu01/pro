@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #2e2e3e;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.output {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.output input {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.output button {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.settings label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
